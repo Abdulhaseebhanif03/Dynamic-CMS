@@ -17,7 +17,8 @@
       "Bash(tail:*)",
       "Bash(head:*)",
       "Bash(dir:*)",
-      "Bash(findstr:*)"
+      "Bash(findstr:*)",
+      "Bash(git checkout:*)"
     ]
   }
 }
