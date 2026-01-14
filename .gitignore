@@ -17,3 +17,35 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# Cache files
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/testing/*
+/bootstrap/cache/*
+!storage/framework/cache/.gitignore
+!storage/framework/sessions/.gitignore
+!storage/framework/views/.gitignore
+!storage/framework/testing/.gitignore
+!bootstrap/cache/.gitignore
+
+# Logs
+/storage/logs/*
+!storage/logs/.gitignore
+
+# Documentation and text files
+*.md
+!README.md
+*.txt
+!LICENSE.txt
+
+# Misc
+*.log
+*.cache
+*.bak
+*.swp
+*.tmp
+.DS_Store
+Thumbs.db
+nul
