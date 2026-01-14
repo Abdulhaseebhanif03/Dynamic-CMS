@@ -1,0 +1,43 @@
+{
+    "name": "Ecommerce Starter",
+    "slug": "ecommerce-starter",
+    "version": "1.0.0",
+    "description": "A modern, fully-featured ecommerce theme with product showcases, shopping features, and conversion-optimized layouts. Perfect for online stores, marketplaces, and retail businesses.",
+    "author": "EduCVE Team",
+    "author_url": "https://educve.com",
+    "category": "Ecommerce",
+    "tags": ["ecommerce", "shop", "store", "products", "retail", "marketplace"],
+    "preview": "preview.jpg",
+    "home_version": "v1",
+    "color_presets": {
+        "primary": "#2563eb",
+        "secondary": "#7c3aed",
+        "accent": "#f59e0b",
+        "success": "#10b981",
+        "dark": "#1e293b",
+        "light": "#f8fafc"
+    },
+    "font_presets": {
+        "heading": "Poppins",
+        "body": "Inter"
+    },
+    "sections": [
+        "ecom-hero",
+        "product-categories",
+        "featured-products",
+        "product-grid",
+        "special-offers",
+        "brand-showcase",
+        "testimonials",
+        "newsletter",
+        "features-strip",
+        "about-store",
+        "contact-cta"
+    ],
+    "layouts": ["default", "full-width", "sidebar"],
+    "supports": ["dark-mode", "rtl", "lazy-loading"],
+    "requirements": {
+        "php": ">=8.0",
+        "laravel": ">=9.0"
+    }
+}

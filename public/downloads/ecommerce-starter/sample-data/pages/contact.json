@@ -1,0 +1,66 @@
+{
+    "title": "Contact Us",
+    "slug": "contact-us",
+    "description": "Get in touch with our team",
+    "layout": "default",
+    "sections": [
+        {
+            "type": "ecom-hero",
+            "order": 1,
+            "data": {
+                "title": "Get In Touch",
+                "subtitle": "Have a question, feedback, or just want to say hello? We'd love to hear from you!",
+                "button_text": "Email Us",
+                "button_link": "mailto:support@store.com",
+                "secondary_button_text": "Call Now",
+                "secondary_button_link": "tel:+18001234567",
+                "background_image": "/assets/themes/ecommerce-starter/images/contact-hero.jpg",
+                "overlay_opacity": "0.6",
+                "alignment": "center"
+            }
+        },
+        {
+            "type": "features-strip",
+            "order": 2,
+            "data": {
+                "columns": "3",
+                "style": "boxed",
+                "icon_style": "circle",
+                "features": [
+                    {"icon": "fas fa-phone-alt", "title": "Call Us", "description": "+1 (800) 123-4567"},
+                    {"icon": "fas fa-envelope", "title": "Email Us", "description": "support@store.com"},
+                    {"icon": "fas fa-map-marker-alt", "title": "Visit Us", "description": "123 Store Street, NY 10001"}
+                ]
+            }
+        },
+        {
+            "type": "contact-cta",
+            "order": 3,
+            "data": {
+                "title": "Customer Support",
+                "subtitle": "Our dedicated support team is available 24/7 to help you with orders, returns, and any questions you may have.",
+                "button_text": "Live Chat",
+                "button_link": "#live-chat",
+                "phone": "+1 (800) 123-4567",
+                "email": "support@store.com",
+                "style": "outline",
+                "contacts": [
+                    {"icon": "fab fa-whatsapp", "text": "WhatsApp", "link": "https://wa.me/18001234567"},
+                    {"icon": "fab fa-facebook-messenger", "text": "Messenger", "link": "#"}
+                ]
+            }
+        },
+        {
+            "type": "newsletter",
+            "order": 4,
+            "data": {
+                "title": "Stay Updated",
+                "subtitle": "Subscribe to our newsletter for the latest news, deals, and updates",
+                "button_text": "Subscribe",
+                "placeholder_text": "Your email address",
+                "style": "simple",
+                "privacy_text": "We'll never share your email. Unsubscribe anytime."
+            }
+        }
+    ]
+}

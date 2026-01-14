@@ -1,0 +1,657 @@
+{
+    "ecom-hero": {
+        "name": "Ecommerce Hero Banner",
+        "description": "Full-width hero section with promotional content for ecommerce",
+        "category": "hero",
+        "preview": "sections/ecom-hero-preview.jpg",
+        "fields": [
+            {
+                "name": "title",
+                "label": "Hero Title",
+                "type": "text",
+                "default": "Discover Amazing Products",
+                "placeholder": "Enter main headline"
+            },
+            {
+                "name": "subtitle",
+                "label": "Subtitle",
+                "type": "textarea",
+                "default": "Shop the latest trends with exclusive deals",
+                "placeholder": "Enter supporting text"
+            },
+            {
+                "name": "badge_text",
+                "label": "Badge Text",
+                "type": "text",
+                "default": "Hot Deal",
+                "placeholder": "e.g., New Arrivals, Hot Deal"
+            },
+            {
+                "name": "discount_text",
+                "label": "Discount Text",
+                "type": "text",
+                "default": "Up to 50% OFF",
+                "placeholder": "e.g., Up to 50% OFF"
+            },
+            {
+                "name": "button_text",
+                "label": "Primary Button Text",
+                "type": "text",
+                "default": "Shop Now"
+            },
+            {
+                "name": "button_link",
+                "label": "Primary Button Link",
+                "type": "text",
+                "default": "/shop"
+            },
+            {
+                "name": "secondary_button_text",
+                "label": "Secondary Button Text",
+                "type": "text",
+                "default": "View Catalog"
+            },
+            {
+                "name": "secondary_button_link",
+                "label": "Secondary Button Link",
+                "type": "text",
+                "default": "/catalog"
+            },
+            {
+                "name": "background_image",
+                "label": "Background Image",
+                "type": "image",
+                "default": ""
+            },
+            {
+                "name": "overlay_opacity",
+                "label": "Overlay Opacity",
+                "type": "select",
+                "options": ["0.3", "0.4", "0.5", "0.6", "0.7"],
+                "default": "0.5"
+            },
+            {
+                "name": "alignment",
+                "label": "Content Alignment",
+                "type": "select",
+                "options": ["left", "center"],
+                "default": "left"
+            }
+        ]
+    },
+    "product-categories": {
+        "name": "Product Categories",
+        "description": "Display product categories with images",
+        "category": "content",
+        "preview": "sections/categories-preview.jpg",
+        "fields": [
+            {
+                "name": "title",
+                "label": "Section Title",
+                "type": "text",
+                "default": "Shop by Category"
+            },
+            {
+                "name": "subtitle",
+                "label": "Section Subtitle",
+                "type": "text",
+                "default": "Browse our most popular categories"
+            },
+            {
+                "name": "columns",
+                "label": "Columns",
+                "type": "select",
+                "options": ["3", "4", "6"],
+                "default": "4"
+            },
+            {
+                "name": "show_counts",
+                "label": "Show Product Counts",
+                "type": "checkbox",
+                "default": true
+            },
+            {
+                "name": "categories",
+                "label": "Categories",
+                "type": "repeater",
+                "fields": [
+                    {"name": "name", "label": "Category Name", "type": "text"},
+                    {"name": "image", "label": "Category Image", "type": "image"},
+                    {"name": "link", "label": "Category Link", "type": "text"},
+                    {"name": "count", "label": "Product Count", "type": "number"}
+                ]
+            }
+        ]
+    },
+    "featured-products": {
+        "name": "Featured Products",
+        "description": "Showcase featured products with quick actions",
+        "category": "content",
+        "preview": "sections/featured-preview.jpg",
+        "fields": [
+            {
+                "name": "title",
+                "label": "Section Title",
+                "type": "text",
+                "default": "Featured Products"
+            },
+            {
+                "name": "subtitle",
+                "label": "Section Subtitle",
+                "type": "text",
+                "default": "Handpicked products just for you"
+            },
+            {
+                "name": "columns",
+                "label": "Products Per Row",
+                "type": "select",
+                "options": ["3", "4"],
+                "default": "4"
+            },
+            {
+                "name": "show_badge",
+                "label": "Show Badges",
+                "type": "checkbox",
+                "default": true
+            },
+            {
+                "name": "show_rating",
+                "label": "Show Ratings",
+                "type": "checkbox",
+                "default": true
+            },
+            {
+                "name": "view_all_link",
+                "label": "View All Link",
+                "type": "text",
+                "default": "/products"
+            },
+            {
+                "name": "view_all_text",
+                "label": "View All Text",
+                "type": "text",
+                "default": "View All Products"
+            },
+            {
+                "name": "products",
+                "label": "Products",
+                "type": "repeater",
+                "fields": [
+                    {"name": "name", "label": "Product Name", "type": "text"},
+                    {"name": "image", "label": "Product Image", "type": "image"},
+                    {"name": "price", "label": "Price", "type": "number"},
+                    {"name": "sale_price", "label": "Sale Price", "type": "number"},
+                    {"name": "link", "label": "Product Link", "type": "text"},
+                    {"name": "badge", "label": "Badge Text", "type": "text"},
+                    {"name": "badge_type", "label": "Badge Type", "type": "select", "options": ["new", "sale", "hot"]},
+                    {"name": "category", "label": "Category", "type": "text"},
+                    {"name": "rating", "label": "Rating (1-5)", "type": "number"},
+                    {"name": "reviews", "label": "Review Count", "type": "number"}
+                ]
+            }
+        ]
+    },
+    "product-grid": {
+        "name": "Product Grid with Tabs",
+        "description": "Filterable product grid with category tabs",
+        "category": "content",
+        "preview": "sections/grid-preview.jpg",
+        "fields": [
+            {
+                "name": "title",
+                "label": "Section Title",
+                "type": "text",
+                "default": "Our Products"
+            },
+            {
+                "name": "subtitle",
+                "label": "Section Subtitle",
+                "type": "text",
+                "default": "Browse our collection"
+            },
+            {
+                "name": "columns",
+                "label": "Products Per Row",
+                "type": "select",
+                "options": ["3", "4"],
+                "default": "4"
+            },
+            {
+                "name": "show_load_more",
+                "label": "Show Load More Button",
+                "type": "checkbox",
+                "default": true
+            },
+            {
+                "name": "load_more_link",
+                "label": "Load More Link",
+                "type": "text",
+                "default": "/products"
+            },
+            {
+                "name": "tabs",
+                "label": "Filter Tabs",
+                "type": "repeater",
+                "fields": [
+                    {"name": "name", "label": "Tab Name", "type": "text"},
+                    {"name": "filter", "label": "Filter Key", "type": "text"}
+                ]
+            },
+            {
+                "name": "products",
+                "label": "Products",
+                "type": "repeater",
+                "fields": [
+                    {"name": "name", "label": "Product Name", "type": "text"},
+                    {"name": "image", "label": "Product Image", "type": "image"},
+                    {"name": "price", "label": "Price", "type": "number"},
+                    {"name": "sale_price", "label": "Sale Price", "type": "number"},
+                    {"name": "link", "label": "Product Link", "type": "text"},
+                    {"name": "category", "label": "Category Name", "type": "text"},
+                    {"name": "category_filter", "label": "Category Filter Key", "type": "text"},
+                    {"name": "badge", "label": "Badge Text", "type": "text"},
+                    {"name": "badge_type", "label": "Badge Type", "type": "select", "options": ["new", "sale", "bestseller"]},
+                    {"name": "discount_percent", "label": "Discount %", "type": "number"},
+                    {"name": "rating", "label": "Rating (1-5)", "type": "number"},
+                    {"name": "reviews", "label": "Review Count", "type": "number"}
+                ]
+            }
+        ]
+    },
+    "special-offers": {
+        "name": "Special Offers / Deal",
+        "description": "Highlight a special deal with countdown timer",
+        "category": "promotional",
+        "preview": "sections/deals-preview.jpg",
+        "fields": [
+            {
+                "name": "title",
+                "label": "Deal Title",
+                "type": "text",
+                "default": "Deal of the Day"
+            },
+            {
+                "name": "product_name",
+                "label": "Product Name",
+                "type": "text",
+                "default": "Premium Product"
+            },
+            {
+                "name": "product_description",
+                "label": "Product Description",
+                "type": "textarea",
+                "default": "Get this amazing product at an unbeatable price. Limited time offer!"
+            },
+            {
+                "name": "product_image",
+                "label": "Product Image",
+                "type": "image"
+            },
+            {
+                "name": "original_price",
+                "label": "Original Price",
+                "type": "number",
+                "default": 199.99
+            },
+            {
+                "name": "sale_price",
+                "label": "Sale Price",
+                "type": "number",
+                "default": 99.99
+            },
+            {
+                "name": "end_date",
+                "label": "Deal End Date",
+                "type": "text",
+                "placeholder": "YYYY-MM-DD HH:MM:SS"
+            },
+            {
+                "name": "button_text",
+                "label": "Button Text",
+                "type": "text",
+                "default": "Shop Now"
+            },
+            {
+                "name": "button_link",
+                "label": "Button Link",
+                "type": "text",
+                "default": "#"
+            },
+            {
+                "name": "features",
+                "label": "Product Features",
+                "type": "repeater",
+                "fields": [
+                    {"name": "text", "label": "Feature Text", "type": "text"}
+                ]
+            }
+        ]
+    },
+    "brand-showcase": {
+        "name": "Brand Showcase",
+        "description": "Display partner or brand logos",
+        "category": "content",
+        "preview": "sections/brands-preview.jpg",
+        "fields": [
+            {
+                "name": "title",
+                "label": "Section Title",
+                "type": "text",
+                "default": "Trusted by Top Brands"
+            },
+            {
+                "name": "subtitle",
+                "label": "Section Subtitle",
+                "type": "text",
+                "default": ""
+            },
+            {
+                "name": "display_style",
+                "label": "Display Style",
+                "type": "select",
+                "options": ["grid", "carousel", "marquee"],
+                "default": "grid"
+            },
+            {
+                "name": "grayscale",
+                "label": "Grayscale Effect",
+                "type": "checkbox",
+                "default": true
+            },
+            {
+                "name": "background_color",
+                "label": "Background Color",
+                "type": "color",
+                "default": "#f8fafc"
+            },
+            {
+                "name": "brands",
+                "label": "Brands",
+                "type": "repeater",
+                "fields": [
+                    {"name": "name", "label": "Brand Name", "type": "text"},
+                    {"name": "logo", "label": "Brand Logo", "type": "image"},
+                    {"name": "link", "label": "Brand Link", "type": "text"}
+                ]
+            }
+        ]
+    },
+    "testimonials": {
+        "name": "Customer Testimonials",
+        "description": "Display customer reviews and testimonials",
+        "category": "social-proof",
+        "preview": "sections/testimonials-preview.jpg",
+        "fields": [
+            {
+                "name": "title",
+                "label": "Section Title",
+                "type": "text",
+                "default": "What Our Customers Say"
+            },
+            {
+                "name": "subtitle",
+                "label": "Section Subtitle",
+                "type": "text",
+                "default": "Real reviews from real customers"
+            },
+            {
+                "name": "columns",
+                "label": "Testimonials Per Row",
+                "type": "select",
+                "options": ["2", "3"],
+                "default": "3"
+            },
+            {
+                "name": "show_rating",
+                "label": "Show Ratings",
+                "type": "checkbox",
+                "default": true
+            },
+            {
+                "name": "style",
+                "label": "Display Style",
+                "type": "select",
+                "options": ["cards", "minimal", "featured"],
+                "default": "cards"
+            },
+            {
+                "name": "testimonials",
+                "label": "Testimonials",
+                "type": "repeater",
+                "fields": [
+                    {"name": "text", "label": "Review Text", "type": "textarea"},
+                    {"name": "name", "label": "Customer Name", "type": "text"},
+                    {"name": "role", "label": "Role/Title", "type": "text"},
+                    {"name": "avatar", "label": "Avatar Image", "type": "image"},
+                    {"name": "rating", "label": "Rating (1-5)", "type": "number"},
+                    {"name": "verified", "label": "Verified Buyer", "type": "checkbox"},
+                    {"name": "product", "label": "Product Purchased", "type": "text"}
+                ]
+            }
+        ]
+    },
+    "newsletter": {
+        "name": "Newsletter Signup",
+        "description": "Email subscription form with promotional text",
+        "category": "conversion",
+        "preview": "sections/newsletter-preview.jpg",
+        "fields": [
+            {
+                "name": "title",
+                "label": "Title",
+                "type": "text",
+                "default": "Subscribe to Our Newsletter"
+            },
+            {
+                "name": "subtitle",
+                "label": "Subtitle",
+                "type": "text",
+                "default": "Get updates about new products and special offers"
+            },
+            {
+                "name": "discount_text",
+                "label": "Discount Badge Text",
+                "type": "text",
+                "default": "Get 10% OFF your first order!"
+            },
+            {
+                "name": "button_text",
+                "label": "Button Text",
+                "type": "text",
+                "default": "Subscribe"
+            },
+            {
+                "name": "placeholder_text",
+                "label": "Input Placeholder",
+                "type": "text",
+                "default": "Enter your email address"
+            },
+            {
+                "name": "style",
+                "label": "Style",
+                "type": "select",
+                "options": ["gradient", "image", "simple"],
+                "default": "gradient"
+            },
+            {
+                "name": "background_image",
+                "label": "Background Image (for image style)",
+                "type": "image"
+            },
+            {
+                "name": "privacy_text",
+                "label": "Privacy Text",
+                "type": "text",
+                "default": "We respect your privacy. Unsubscribe at any time."
+            }
+        ]
+    },
+    "features-strip": {
+        "name": "Features Strip",
+        "description": "Horizontal strip showing key store features",
+        "category": "content",
+        "preview": "sections/features-preview.jpg",
+        "fields": [
+            {
+                "name": "columns",
+                "label": "Features Per Row",
+                "type": "select",
+                "options": ["3", "4"],
+                "default": "4"
+            },
+            {
+                "name": "style",
+                "label": "Style",
+                "type": "select",
+                "options": ["boxed", "minimal", "bordered"],
+                "default": "boxed"
+            },
+            {
+                "name": "icon_style",
+                "label": "Icon Style",
+                "type": "select",
+                "options": ["circle", "square", "plain"],
+                "default": "circle"
+            },
+            {
+                "name": "features",
+                "label": "Features",
+                "type": "repeater",
+                "fields": [
+                    {"name": "icon", "label": "Icon Class", "type": "text", "placeholder": "fas fa-truck"},
+                    {"name": "title", "label": "Feature Title", "type": "text"},
+                    {"name": "description", "label": "Feature Description", "type": "text"}
+                ]
+            }
+        ]
+    },
+    "about-store": {
+        "name": "About Store",
+        "description": "About section with image and stats",
+        "category": "content",
+        "preview": "sections/about-preview.jpg",
+        "fields": [
+            {
+                "name": "title",
+                "label": "Title",
+                "type": "text",
+                "default": "About Our Store"
+            },
+            {
+                "name": "subtitle",
+                "label": "Subtitle",
+                "type": "text",
+                "default": "Your trusted shopping destination"
+            },
+            {
+                "name": "description",
+                "label": "Description",
+                "type": "richtext",
+                "default": "We are committed to providing the best products and shopping experience."
+            },
+            {
+                "name": "image",
+                "label": "About Image",
+                "type": "image"
+            },
+            {
+                "name": "button_text",
+                "label": "Button Text",
+                "type": "text",
+                "default": "Learn More"
+            },
+            {
+                "name": "button_link",
+                "label": "Button Link",
+                "type": "text",
+                "default": "/about"
+            },
+            {
+                "name": "layout",
+                "label": "Image Position",
+                "type": "select",
+                "options": ["image-right", "image-left"],
+                "default": "image-right"
+            },
+            {
+                "name": "features",
+                "label": "Features List",
+                "type": "repeater",
+                "fields": [
+                    {"name": "icon", "label": "Icon Class", "type": "text"},
+                    {"name": "text", "label": "Feature Text", "type": "text"}
+                ]
+            },
+            {
+                "name": "stats",
+                "label": "Statistics",
+                "type": "repeater",
+                "fields": [
+                    {"name": "value", "label": "Stat Value", "type": "text"},
+                    {"name": "label", "label": "Stat Label", "type": "text"}
+                ]
+            }
+        ]
+    },
+    "contact-cta": {
+        "name": "Contact CTA",
+        "description": "Call to action for contact or support",
+        "category": "conversion",
+        "preview": "sections/cta-preview.jpg",
+        "fields": [
+            {
+                "name": "title",
+                "label": "Title",
+                "type": "text",
+                "default": "Have Questions?"
+            },
+            {
+                "name": "subtitle",
+                "label": "Subtitle",
+                "type": "text",
+                "default": "Our team is here to help you with any questions or concerns"
+            },
+            {
+                "name": "button_text",
+                "label": "Button Text",
+                "type": "text",
+                "default": "Contact Us"
+            },
+            {
+                "name": "button_link",
+                "label": "Button Link",
+                "type": "text",
+                "default": "/contact"
+            },
+            {
+                "name": "phone",
+                "label": "Phone Number",
+                "type": "text",
+                "placeholder": "+1 234 567 890"
+            },
+            {
+                "name": "email",
+                "label": "Email Address",
+                "type": "text",
+                "placeholder": "support@example.com"
+            },
+            {
+                "name": "style",
+                "label": "Style",
+                "type": "select",
+                "options": ["gradient", "solid", "outline"],
+                "default": "gradient"
+            },
+            {
+                "name": "contacts",
+                "label": "Additional Contact Methods",
+                "type": "repeater",
+                "fields": [
+                    {"name": "icon", "label": "Icon Class", "type": "text"},
+                    {"name": "text", "label": "Contact Text", "type": "text"},
+                    {"name": "link", "label": "Contact Link", "type": "text"}
+                ]
+            }
+        ]
+    }
+}
